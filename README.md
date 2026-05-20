@@ -69,7 +69,3 @@ RESULT_PATH=logs/pacr_etth1.txt bash scripts/etth1.sh
 - `data_provider/`: dataset loaders.
 - `utils/`: metrics, schedules, early stopping, and logging helpers.
 - `scripts/`: training and diagnostic launch scripts.
-
-## Notes
-
-The scripts do not include hard-coded target MSE/MAE records. They only define training configurations and write runtime metrics produced by `run.py`.
